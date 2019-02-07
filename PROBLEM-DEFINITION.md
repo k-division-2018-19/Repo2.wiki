@@ -1,132 +1,59 @@
-## Designers:-
-•	nikhil hasabi
-pavan 
-
-
-
-
-## Questions asked to clients for arriving at objectives, functions and constraints
-
-|Questions such as|
-|:----------------|
-|1. Do you want machine for domestic use or commercial use?|
-|2. Do you want the machine with battery backup or with direct electric supply ?|
-|3. Do you want the machine for outdoor or indoor purpose ?|
-|4. Do you want the machine only for painting purpose or also for cleaning ?|
-|5. How much are you willing to pay for your machine ?|
-|6. Do you want the machine to brush or spray the wall ?|
-|7. Do you want the machine to paint in multi colour form or single colour form ?|
-|8. Do you want the machine to be static or portable ?|
-|9. What is maximum height you want your machine to reach for painting ?|
-|10. What is the weight you want the machine to be ?|
-
-These are the answers for the questions asked to the clients by the designers. By this the designers we able to understand the objectives(O), constraints(C) and functions(F) for the product their client need and design it in the according manner. 
-
-|Answers|
-|:------|
-|1. The machine should be used for both commercial and domestic use.(O)|
-|2. The should work with direct electric supply.(O)|
-|3. For both indoor and outdoor purpose.(O)|
-|4. The machine should be used only for painting purpose.(O)|
-|5. The cost of the machine should be around 2000 to 4000 Rupees.(C)|
-|6. The machine should be able to spray the wall.(F)|
-|7. The machine should paint in single color form.(F)|
-|8. The machine should be portable.(F)|
-|9. The machine should able to paint to minimum 1 metres of height.(C)|
-|10. The machine should not exceed a weight of 5 kilograms.(C)|
-
-
-|Observation and from Lit. survey|Requirements|
-|:-------------------------------|:-----------| 
-|1. There is less man power in construction industry.|Hence there is a need for this which works more efficient than human beings.|
-|2. Painting on high heights is unsafe.|A wall painting machine is to be designed for painting works at high heights.|
-|3. Painting on large scale buildings.|It should be able to work fast and with greater efficiency.|
-
-
-## Identify client’s objectives:-
-
-|Sl. No|Objectives|
-|:-----|:---------|
-|01|To improve safety by eliminating painting works at high heights.|
-|02|To perform single colour painting on walls.|
-|03|To ensure the cleanliness throughout the painting process.|
-|04|It should not only be used on small scale painting purpose but also be able to perform on big structures.|
-|05|To ensure the good quality painting.|
-
-## Prioritize the identified design objectives
-
-Priority among various objectives is set through a technique called Pair-wise Comparison             Chart (PCC) 
-
-|Objectives|Painting Quality|Cost|Color Type|Portable|Score|
-|:---------|:---------------:|:---:|:---------:|:-------:|:----:|
-|Painting Quality|***|1|1|1|3|
-|Cost|1|***|0|0|1|
-|Color Type|1|0|***|1|1|
-|Portable|1|0|1|***|2|
-
-
-### Rank the objectives in order of decreasing value of importance and the list is  
-1. Painting Quality 	
-2. Portable 
-3. Colour Type
-4. Cost effective
-
-
-
-
-Based on the information gathered through interaction with client, initial survey and completing phase the problem definition is formulated as follows :-
-
-
-|Problem version 1.1|
-|:-----------------:| 
-|Design a machine for wall painting which reduces human work on scaffolds thereby ensuring human safety and reduces man power and ensuring a good quality painting.|
-
-
-## Identify constraints
-
-1. The cost of machine should be between 2000 to 4000 Rupees.
-
-2. The weight of machine should be less than 5 kilogram.
-
-3. The machine should be able to paint to minimum 1 meter of height.
-
-
-|Problem definition version  1.2|
-|:-----------------------------:|
-|Design a machine that costs between 2000 to 4000 Rupees which should weigh around 5 kilograms or less than that and must be able to paint on the wall at least to the height of 1 meter.|
-
-
-
-## Establish functions 
-
-1. Portable.
-
-2. Automatic.
-
-3. Single colour painting.
-
-4. Paints the wall and ceilings.
-
-5. Light weighted.
-
-6. Reduces repetitive tasks.
-
-7. Cost effective.
-
-
-|Problems definition version 1.3|
-|:-----------------------------:|
-|Design a wall painting machine which is portable and functions automatically. It should paint using single color and should be light weighted which helps in reducing repetitive tasks and is cost effective.|
-
-
-
-
-
-
-
-
-
-##  Problem Statement
-
-“Design a machine for wall painting which reduces human work on scaffolds, reduces manpower thereby ensuring human safety and a good quality painting. The machine should cost around 2000 to 4000 Rupees. The weight of the machine should not exceed 5 kilograms and it should be able to paint on the wall at least to the height of 1 meter. The machine should be portable and function automatically. It should paint u
+# Phase 1:Problem Definition
+# Case study
+## 1. Need Statement:"Castle Building Robot"
+2. ## Designers: NIKHIL,PAVAN,NIKITA,POOJA
+3. ## Clients:
+4. ## Users: Science Museum , General user
+Question such as	Answer	This Question helps Designer in
+1.What are your primary requirements?	The robot should be strong enough	Objective
+2.On what all types of surfaces can it move on ?	Rugged and smooth surfaces	Objective
+3.How should be the power backup of the robot?	3 hours	Objective
+4.What should be the dimensions of the robot?	30x30x30	Objective
+5.How much weight can be lifted by the robot?	2 kg	Constraint
+6.What is the time duration to complete the project?	3 months	Constraint
+7.What should be the maximum weight of the prototype?	4 Kg	Constraint
+8.What is the budget of the project?	Rs. 3000	Constraint
+9.How should the robot interact with the user?	Through remote (continuous programming)	Function
+10.What all functions can it perform?	It can pick geometrical objects and place accordingly.	Function
+11.What all extra functions can it perform ?	It can detect geometrical shape.	function
+Following was the information obtained through basic research and customer interaction.
+Observation from Little survey	Requirements
+The user should be able to use the robot easily.	The total weight of the robot should not exceed 3 Kg.
+User requires a strong robot .	The robot should be able to sustain heavy loads .
+Robot should be able to move easily on all kinds of surfaces.	The robot should be able to move on rough and rugged surfaces.
+Users require a good battery backup of the robot.	The robot should be able to work continuously and efficiently for minimum 3 hours.
+Considering the cost of all the components that are used in product, this was the estimated price.	The total budget should be in the range of Rs 3000-3500.
+1.1 Prepare a list of design objectives
+1.	The robot should have a good battery backup .
+2.	The robot should be affordable.
+3.	The robot should be safe to perform all the operations.
+4.	The robot should be able to move on rugged surface.
+5.	The robot should be strong enough to sustain heavy loads.
+1.2 Prioritize the identified design objectives
+Priorities among various objectives is set through a technique called Pair-Wise Comparison Chart(PCC)
+Goals	Safety	User-Interactive	Affordable	Rugged	Score
+Safety	***	1	1	1	3
+User-interactive	0	***	1	1	2
+Affordable	0	0	***	1	1
+Rugged	0	0	0	***	0
+Rank the objectives in order decreasing value of importance
+1.	Safety
+2.	User-interaction
+3.	Affordable
+4.	Rugged
+# Problem Definition version 1.1
+"Design a castle building robot which ensures safe operations with user interaction , should be affordable and rugged."
+1.3 Identify Constraints
+1.	Weight of the Robot should not exceed 4 Kg.
+2.	Dimensions of the robot should be nearly 30X30X30 cm.
+3.	The cost of the robot should not exceed Rs 3500.
+4.	The project should be completed within 3 months .
+# Problem Definition version 1.2
+"Design a castle building robot which ensures safe operations with user interaction,should be affordable and rugged. The dimensions of the robot should be nearly 30x30x30cm and its weight should not exceed 4 kg. The cost of the robot should not exceed INR 3500 and it should be completed within 3 months."
+1.4 Establish functions
+1.	Robot should be able to pick up geometrical objects and place accordingly.
+2.	Robot should interact with the users and work as directed by the command.
+3.	It should be able to coordinate with the continuous programming of the user.
+# Problem Definition version 1.3
+"Design a castle building robot which ensures safe operations with user interaction ,should be affordable and rugged. The dimensions of the robot should be nearly 30x30x30cm and its weight should not exceed 4 kg. It should be able to pick up geometrical objects and place according to the commands given to it . The cost of the robot should not exceed INR 3500 and it should be completed within 3 months."
 
