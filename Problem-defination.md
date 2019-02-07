@@ -1,7 +1,6 @@
 ## Designers:-
-•	Kausthuba C
- •	Sneha.G. Kurdekar
- •	Dhanush.S.Patankar
+•	nikhil hasabi
+pavan 
 
 
 
