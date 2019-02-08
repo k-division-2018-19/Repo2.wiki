@@ -1,7 +1,7 @@
 # Phase 1:Problem Definition
 ## Case study
 ### 1. Need Statement:"Castle Building Robot"
-### 2. Designers: pavan , nikhil nikita, pooja
+### 2. Designers: Nikhil,Pavan,Pooja,Nikita
 ### 3. Clients: 
 ### 4. Users: public
 
@@ -16,8 +16,7 @@ Question such as|Answer|This Question helps Designer in
 7.What should be the maximum weight of the prototype?|4 Kg|Constraint
 8.What is the budget of the project?|Rs. 3000|Constraint
 9.How should the robot interact with the user?|Through bluetooth(continuous programming)|Function
-10.|Function
-11.What all  extra functions can it perform ?|It can detect geometrical shape.|function
+10.What all  extra functions can it perform ?|It can detect geometrical shape.|function
 ### Following was the information obtained through basic research and customer interaction.
 Observation from Little survey|Requirements
 -|-
@@ -28,9 +27,9 @@ Users require a good battery backup of the robot.|The robot should be able to wo
 Considering the cost of all the components that are used in product, this was the estimated price.|The total budget should be in the range of Rs 3000-3500.
 
 ## 1.1 Prepare a list of design objectives
-1.	The robot should have a good battery backup .
+1.	The robot should build a castle.
 2.	The robot should be affordable.
-3.	The robot should be safe to perform all the operations.
+3.	The robot should be safe to build castle safely.
 4.	The robot should be able to move on rugged surface.
 5.	The robot should be strong enough to sustain heavy loads.
 ## 1.2 Prioritize the identified design objectives
@@ -65,9 +64,9 @@ Rugged|0|0|0|***|0
 
 ## 1.4 Establish functions
 
-1.	Robot should be able to pick up geometrical objects and place accordingly.
-2.	Robot should interact with the users and work as directed by the command.
-3.	It should be able to coordinate with the continuous programming of the user.
+1.	Robot should be able to turn 360 degrees.
+2.	Robot should work wireless.
+3.      Robot should alert when the castle is built. 
 
 ## Problem Definition version 1.3
 
