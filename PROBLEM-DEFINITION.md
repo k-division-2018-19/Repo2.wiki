@@ -3,7 +3,7 @@
 ## 1. Need Statement:"Castle Building Robot"
 2. ## Designers: NIKHIL,PAVAN,NIKITA,POOJA
 3. ## Clients:
-4. ## Users: Science Museum , General user
+4. ## Users: 
 Question such as	Answer	This Question helps Designer in
 1.What are your primary requirements?	The robot should be strong enough	Objective
 2.On what all types of surfaces can it move on ?	Rugged and smooth surfaces	Objective
