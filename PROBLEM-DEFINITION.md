@@ -14,7 +14,7 @@ Question such as|Answer|This Question helps Designer in
 5.How much weight can be lifted by the robot?|200g|Constraint
 6.What is the time duration to complete the project?|3 months|Constraint
 7.What should be the maximum weight of the prototype?|4 Kg|Constraint
-8.What is the budget of the project?|Rs. 3000|Constraint
+8.What is the budget of the project?|Rs. 3500|Constraint
 9.How should the robot interact with the user?|Through bluetooth(continuous programming)|Function
 10.What all  extra functions can it perform ?|It can detect geometrical shape.|function
 ### Following was the information obtained through basic research and customer interaction.
