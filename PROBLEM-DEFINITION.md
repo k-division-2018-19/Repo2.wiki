@@ -67,7 +67,7 @@ Rugged|0|0|0|***|0
 
 1.	Robot should be able to turn 360 degrees.
 2.	Robot should work wireless (Bluetooth).       
-3.      The robot should separate the blocks according to their sizes.
+3.      The robot should separate the blocks according to their shapes.
 4.      The user can vary the speed  accordingly.
 5.      Robot should indicate the user once the castle is completely built.
 ## Problem Definition version 1.3
