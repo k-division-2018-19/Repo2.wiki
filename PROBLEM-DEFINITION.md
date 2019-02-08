@@ -9,13 +9,13 @@ Question such as|Answer|This Question helps Designer in
 -|-|-
 1.What are your primary requirements?|The robot should be strong enough|Objective
 2.On what all types of surfaces can it move on ?|Rugged and smooth surfaces|Objective
-3.What all functions can it perform?|It can pick geometrical objects and place accordingly.|Objective
 4.What should be the dimensions of the robot?| 30cmx30cmx30cm|Objective
 5.How much weight can be lifted by the robot?|200g|Constraint
 6.What is the time duration to complete the project?|3 months|Constraint
 7.What should be the maximum weight of the prototype?|4 Kg|Constraint
 8.What is the budget of the project?|Rs. 3500|Constraint
 9.How should the robot interact with the user?|Through bluetooth(continuous programming)|Function
+9.What all functions can it perform?|It can pick identify objects and place precisely.|Function
 10.What all  extra functions can it perform ?|It can detect geometrical shape.|function
 ### Following was the information obtained through basic research and customer interaction.
 Observation from Little survey|Requirements
@@ -32,6 +32,8 @@ Considering the cost of all the components that are used in product, this was th
 3.	The robot should be safe to use.
 4.	The robot should be able to move on rugged surface.
 5.	The robot should be strong enough to sustain heavy loads.
+6.      Portable
+7.      Durable
 ## 1.2 Prioritize the identified design objectives
 ### Priorities among various objectives is set through a technique called Pair-Wise Comparison Chart(PCC)
 Goals|Safety|User-Interactive|Affordable|Rugged|Score
@@ -44,8 +46,9 @@ Rugged|0|0|0|***|0
 ### Rank the objectives in order decreasing value of importance
 1.	Safety
 2.	User-interaction
-3.	Affordable
-4.	Rugged
+3.      Low maintenance cost
+4.	Affordable
+5.	Rugged
 
 ## Problem Definition version 1.1
 
@@ -66,8 +69,9 @@ Rugged|0|0|0|***|0
 
 1.	Robot should be able to turn 360 degrees.
 2.	Robot should work wireless.
-3.      Robot should alert when the castle is built. 
-
+3.      Robot should alert the user once the castle is completely built. 
+4.      The robot should separate the blocks according to their sizes.
+5.      The user is capable of varying the speed.
 ## Problem Definition version 1.3
 
 ### "Design a castle building robot which ensures safe operations with user interaction ,should be affordable and rugged. The dimensions of the robot should be nearly 30x30x30cm and its weight should not exceed 4 kg. It should be able to pick up geometrical objects and place according to the commands given to it . The cost of the robot should not exceed INR 3500 and it should be completed within 3 months."
