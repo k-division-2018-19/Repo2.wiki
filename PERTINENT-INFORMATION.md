@@ -1,4 +1,10 @@
  
+# Information Collected of castle building robots
+Robotic pick and place automation speeds up the process of picking parts up and placing them in new locations, increasing production rates.
+With many end-of-arm-tooling options available, pick and place robots can be customized to fit specific production requirements. Moving large, small, heavy, or hard-to-handle products can be an easy task to automate in the factory line. Consistency is also a benefit of using a pick and place system. The robots can be easily programmed and tooled to provide multiple applications if required.
+An increase in output with a pick and place robot system offer long-term savings to companies. With the advancements in technology and affordability of robots, more pick and place robotic cells are being installed for automation applications.
+A pick and place robot is the one which is used to pick up an object and place it in the desired location. It can be a cylindrical robot providing movement in horizontal, vertical and rotational axes, a spherical robot providing two rotational and one linear movement, an articulate robot or a scara robot (fixed robots with 3 vertical axes rotary arms).
+Advantages
 # Sources# 
 1.	Debroh Levine Gera (2003).Ancient Greek Ideas on speech, Langauages, and Civilization.ISBN978-0-19-925616-7.Retrived 31 December 2007
 2.	Currie, Adam (1999).”The History of Robotics”.Retrived 10 september 2007.
@@ -57,6 +63,9 @@ Whilst this post gives you a broad overview of the different types of robotic pi
 13.	https://www.blog.robotiq.in
 14.	https://www.scribd.com/project-report
 15.	https://www.airccse.org/journal/avc/papers
+![](http://www.stemrobo.com/wp-content/uploads/2014/07/images.jpg)
+![](https://www.elprocus.com/wp-content/uploads/2013/09/Pick-and-Place-Robot.jpg)
+![](https://sc02.alicdn.com/kf/HTB10ISfhaSWBuNjSsrbq6y0mVXak/Factory-price-6-axis-pick-and-place.jpg_350x350.jpg)
 # 4. Components and Sub-components
 #  
 The pick and place robot actually consists of:
@@ -67,12 +76,7 @@ The pick and place robot actually consists of:
 • Controller: It is used to control the actuators based on the sensor feedback and thus control the motion of each and every joint and eventually the movement of the end effector.
 
 
-# Information Collected of castle building robots
-Robotic pick and place automation speeds up the process of picking parts up and placing them in new locations, increasing production rates.
-With many end-of-arm-tooling options available, pick and place robots can be customized to fit specific production requirements. Moving large, small, heavy, or hard-to-handle products can be an easy task to automate in the factory line. Consistency is also a benefit of using a pick and place system. The robots can be easily programmed and tooled to provide multiple applications if required.
-An increase in output with a pick and place robot system offer long-term savings to companies. With the advancements in technology and affordability of robots, more pick and place robotic cells are being installed for automation applications.
-A pick and place robot is the one which is used to pick up an object and place it in the desired location. It can be a cylindrical robot providing movement in horizontal, vertical and rotational axes, a spherical robot providing two rotational and one linear movement, an articulate robot or a scara robot (fixed robots with 3 vertical axes rotary arms).
-Advantages
+
 Before moving further, let us see few reasons why pick and place robots are preferred: • They are faster and can get the work done in seconds compared to their human counterparts.
 • They are flexible and have the appropriate design.
 • They are accurate.
