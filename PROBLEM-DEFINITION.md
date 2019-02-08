@@ -1,9 +1,9 @@
 # Phase 1:Problem Definition
 ## Case study
 ### 1. Need Statement:"Castle Building Robot"
-### 2. Designers: Nikhil,Pavan,Pooja,Nikita
+### 2. Designers: Nikhil I Hasabi,Pavankumar Benkatti,Pooja Hebbali, Nikita Parakh
 ### 3. Clients: 
-### 4. Users: public
+### 4. Users: Public
 
 Question such as|Answer|This Question helps Designer in
 -|-|-
