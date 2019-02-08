@@ -9,14 +9,14 @@ Question such as|Answer|This Question helps Designer in
 -|-|-
 1.What are your primary requirements?|The robot should be strong enough|Objective
 2.On what all types of surfaces can it move on ?|Rugged and smooth surfaces|Objective
-3.How should be the power backup of the robot?|3 hours|Objective
-4.What should be the dimensions of the robot?| 30x30x30|Objective
-5.How much weight can be lifted by the robot?|2 kg|Constraint
+3.What all functions can it perform?|It can pick geometrical objects and place accordingly.|Objective
+4.What should be the dimensions of the robot?| 30cmx30cmx30cm|Objective
+5.How much weight can be lifted by the robot?|200g|Constraint
 6.What is the time duration to complete the project?|3 months|Constraint
 7.What should be the maximum weight of the prototype?|4 Kg|Constraint
 8.What is the budget of the project?|Rs. 3000|Constraint
-9.How should the robot interact with the user?|Through remote (continuous programming)|Function
-10.What all functions can it perform?|It can pick geometrical objects and place accordingly.|Function
+9.How should the robot interact with the user?|Through bluetooth(continuous programming)|Function
+10.|Function
 11.What all  extra functions can it perform ?|It can detect geometrical shape.|function
 ### Following was the information obtained through basic research and customer interaction.
 Observation from Little survey|Requirements
