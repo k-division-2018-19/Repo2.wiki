@@ -24,7 +24,7 @@ The user should be able to use the robot easily.|The total weight of the robot s
 User requires a strong robot .|The robot should be able to sustain heavy loads .
 Robot should be able to move easily on all kinds of surfaces.|The robot should be able to move on rough and rugged surfaces.
 Users require a good battery backup of the robot.|The robot should be able to work continuously and efficiently for minimum 3 hours.
-Considering the cost of all the components that are used in product, this was the estimated price.|The total budget should be in the range of Rs 3000-3500.
+Considering the cost of all the components that are used in product, this was the estimated price.|The total budget should be in the range of Rs 3400-3800.
 
 ## 1.1 Prepare a list of design objectives
 1.	The robot should build a castle.
