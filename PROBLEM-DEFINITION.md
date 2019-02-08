@@ -29,7 +29,7 @@ Considering the cost of all the components that are used in product, this was th
 ## 1.1 Prepare a list of design objectives
 1.	The robot should build a castle.
 2.	The robot should be affordable.
-3.	The robot should be safe to build castle safely.
+3.	The robot should be safe to use.
 4.	The robot should be able to move on rugged surface.
 5.	The robot should be strong enough to sustain heavy loads.
 ## 1.2 Prioritize the identified design objectives
