@@ -26,7 +26,9 @@ Before moving further, let us see few reasons why pick and place robots are pref
 # 2. TYPES OF CASTLE BUILDING ROBOTS:
 ## a. Robotic Arm:
 Probably the most common type of pick and place robot is the robotic arm type; which typically come as 5 axis robots for standard pick and place application in plane, or 6 axis robots for more complex applications where the products needs twisting from the horizontal ![Robotic Arm(https://www.granta-automation.co.uk)
-## b. Cartesian: The cartesian robot is also a very common type of pick and place robot, that used to be cheaper, but is now not so commonly installed apart from for injection moulding machines.  
+![](http://www.stemrobo.com/wp-content/uploads/2014/07/images.jpg)
+## b. Cartesian: The cartesian robot is also a very common type of pick and place robot, that used to be cheaper, but is now not so commonly installed apart from for injection moulding machines. 
+![](https://www.elprocus.com/wp-content/uploads/2013/09/Pick-and-Place-Robot.jpg) 
 ## c.Delta
 Delta robots are mounted above conveyors and are typically used for high speed pick and place applications.
  
@@ -63,8 +65,8 @@ Whilst this post gives you a broad overview of the different types of robotic pi
 13.	https://www.blog.robotiq.in
 14.	https://www.scribd.com/project-report
 15.	https://www.airccse.org/journal/avc/papers
-![](http://www.stemrobo.com/wp-content/uploads/2014/07/images.jpg)
-![](https://www.elprocus.com/wp-content/uploads/2013/09/Pick-and-Place-Robot.jpg)
+
+
 ![](https://sc02.alicdn.com/kf/HTB10ISfhaSWBuNjSsrbq6y0mVXak/Factory-price-6-axis-pick-and-place.jpg_350x350.jpg)
 # 4. Components and Sub-components
 #  
