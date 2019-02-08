@@ -20,7 +20,7 @@ Question such as|Answer|This Question helps Designer in
 ### Following was the information obtained through basic research and customer interaction.
 Observation from Little survey|Requirements
 -|-
-The user should be able to use the robot easily.|The total weight of the robot should not exceed 3 Kg.
+The user should be able to use the robot easily.|The total weight of the robot should not exceed 4 Kg.
 User requires a strong robot .|The robot should be able to sustain heavy loads .
 Robot should be able to move easily on all kinds of surfaces.|The robot should be able to move on rough and rugged surfaces.
 Users require a good battery backup of the robot.|The robot should be able to work continuously and efficiently for minimum 3 hours.
