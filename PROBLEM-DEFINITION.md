@@ -27,13 +27,12 @@ Users require a good battery backup of the robot.|The robot should be able to wo
 Considering the cost of all the components that are used in product, this was the estimated price.|The total budget should be in the range of Rs 3400-3800.
 
 ## 1.1 Prepare a list of design objectives
-1.	The robot should build a castle.
-2.	The robot should be affordable.
-3.	The robot should be safe to use.
-4.	The robot should be able to move on rugged surface.
-5.	The robot should be strong enough to sustain heavy loads.
-6.      Portable
-7.      Durable
+
+1.	The robot should be affordable.
+2.	The robot should be safe to use & user interactive
+3.	The robot should be able to move on rugged surface.
+4.	The robot should be strong enough to sustain heavy loads.
+5.      Portable & Durable.     
 ## 1.2 Prioritize the identified design objectives
 ### Priorities among various objectives is set through a technique called Pair-Wise Comparison Chart(PCC)
 Goals|Safety|User-Interactive|Affordable|Rugged|Score
@@ -46,9 +45,8 @@ Rugged|0|0|0|***|0
 ### Rank the objectives in order decreasing value of importance
 1.	Safety
 2.	User-interaction
-3.      Low maintenance cost
-4.	Affordable
-5.	Rugged
+3.	Affordable
+4.	Rugged
 
 ## Problem Definition version 1.1
 
@@ -67,11 +65,11 @@ Rugged|0|0|0|***|0
 
 ## 1.4 Establish functions
 
-1.	Robot should be able to turn 360 degrees.
-2.	Robot should work wireless.
-3.      Robot should alert the user once the castle is completely built. 
-4.      The robot should separate the blocks according to their sizes.
-5.      The user is capable of varying the speed.
+1.	Robot should be able to turn 180 degrees.
+2.	Robot should work wireless (Bluetooth).       
+3.      The robot should separate the blocks according to their sizes.
+4.      The user can vary the speed  accordingly.
+5.      Robot should indicate the user once the castle is completely built.
 ## Problem Definition version 1.3
 
-### "Design a castle building robot which ensures safe operations with user interaction ,should be affordable and rugged. The dimensions of the robot should be nearly 30x30x30cm and its weight should not exceed 4 kg. It should be able to pick up geometrical objects and place according to the commands given to it . The cost of the robot should not exceed INR 3500 and it should be completed within 3 months."
+### "Design a castle building robot which ensures safe operations with user interaction ,should be affordable and rugged. The dimensions of the robot should be nearly 30cmx30cmx30cm and its weight should not exceed 4 kg. It should be able to pick up geometrical objects and place according to the commands given to it . The cost of the robot should not exceed INR 3500 and it should be completed within 3 months. Robot should be able to turn 180 degrees and pick the block and place where ever necessary.Robot should work wireless that is it should work through bluetooth. The robot should separate the blocks according to their sizes like cube, square, triangle etc.. The user can vary the speed  accordingly.Robot should indicate the user once the castle is completely built.
