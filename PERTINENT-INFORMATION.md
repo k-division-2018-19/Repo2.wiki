@@ -34,7 +34,7 @@ Delta robots are mounted above conveyors and are typically used for high speed p
  
 ## d. Fast Pick
 Fast pick robots are also another option for fast pick and place applications; with cycle times as fast as 150 cycles per minute.
- 
+![](https://www.collaborativerobotarm.com/uploads/images/client/Pick%20and%20Place%20(1).jpg)
 ## e. Collaborative
 In recent years a wide range of different types of collaborative robots have hit the market and these are becoming increasingly used in industrial applications, but they are mostly smaller, slower robots with less of the complex functionality available. This limits their usefulness for some applications.
  
