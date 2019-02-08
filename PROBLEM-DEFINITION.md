@@ -65,7 +65,7 @@ Rugged|0|0|0|***|0
 
 ## 1.4 Establish functions
 
-1.	Robot should be able to turn 180 degrees.
+1.	Robot should be able to turn 360 degrees.
 2.	Robot should work wireless (Bluetooth).       
 3.      The robot should separate the blocks according to their sizes.
 4.      The user can vary the speed  accordingly.
