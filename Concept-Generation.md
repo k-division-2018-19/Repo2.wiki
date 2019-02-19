@@ -12,7 +12,6 @@ Building block(materials)|Assembling into a castle
 1.The robot must Sense the blocks .
 2.The robot should be able to pick the blocks.
 3.The robot should accurately place the blocks.
-
 ## BLACK BOX REPRESENTATIVE
 ![](https://user-images.githubusercontent.com/47137598/52936643-c9727f80-3382-11e9-95a9-687c09f9597e.jpeg)
 
@@ -22,3 +21,16 @@ Building block(materials)|Assembling into a castle
 ## MORPHOLOGICAL CHART
 |FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-|-|-|-|-|
+Detect the block|proximity sensors|IR sensors|Ultrasonic sensor|Radio sensors|
+Picking the blocks|Vacuum pump|CLaw mechanism|Robotic arm|Hook mechanism|
+place the block|code-fed mechanism|robotic arms|lifting mechanism|remote controlled mechanism|
+360° Movement|DC motor|Wheel bearings|Belt mechanism|Sprocket mechanism|.
+## Sketches
+### Sketch 1
+![](https://user-images.githubusercontent.com/47137598/52999958-2e92a780-344d-11e9-9a14-fcb2f1bbee9d.jpg)
+Sketch 2
+![](https://user-images.githubusercontent.com/47137598/53000085-85987c80-344d-11e9-8689-8244c670c88a.jpg)
+Sketch 3
+![](https://user-images.githubusercontent.com/47137598/53000193-d3ad8000-344d-11e9-95ff-7d153d5f998f.jpg)
+Sketch 4
+![](https://user-images.githubusercontent.com/47137598/53000259-f63f9900-344d-11e9-87d9-b0188724488b.jpg)
