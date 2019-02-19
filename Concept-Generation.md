@@ -16,8 +16,9 @@ Building block(materials)|Assembling into a castle
 ![](https://user-images.githubusercontent.com/47137598/52936643-c9727f80-3382-11e9-95a9-687c09f9597e.jpeg)
 
 ## FUNCTIONAL TREE
-![](https://user-images.githubusercontent.com/47137598/52937094-333f5900-3384-11e9-83c2-86ac2d731444.jpeg)
-
+![](https://user-images.githubusercontent.com/47137598/53000949-84684f00-344f-11e9-897a-f1551c5f6bc2.jpg)
+## Glass box
+![](https://user-images.githubusercontent.com/47137598/53001103-e7f27c80-344f-11e9-9c2e-958731a7164b.jpg)
 ## MORPHOLOGICAL CHART
 |FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-|-|-|-|-|
