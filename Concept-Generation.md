@@ -18,20 +18,16 @@ Building block(materials)|Assembling into a castle
 ## FUNCTIONAL TREE
 ![](https://user-images.githubusercontent.com/47137598/53192909-91469780-3635-11e9-972f-a7a6ce5c5fe1.PNG)
 ## Glass box
-
+![](https://user-images.githubusercontent.com/47137598/53193993-601b9680-3638-11e9-8103-9a720477019e.PNG)
 ## MORPHOLOGICAL CHART
-|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
-|-|-|-|-|-|
-Detect the block|proximity sensors|IR sensors|Ultrasonic sensor|Radio sensors|
-Picking the blocks|Vacuum pump|CLaw mechanism|Robotic arm|Hook mechanism|
-place the block|code-fed mechanism|robotic arms|lifting mechanism|remote controlled mechanism|
-360° Movement|DC motor|Wheel bearings|Belt mechanism|Sprocket mechanism|.
+![](https://user-images.githubusercontent.com/47137598/53194173-c43e5a80-3638-11e9-97a3-ed2409f8909f.PNG)
 ## Sketches
 ### Sketch 1
-![](https://user-images.githubusercontent.com/47137598/52999958-2e92a780-344d-11e9-9a14-fcb2f1bbee9d.jpg)
+![](https://user-images.githubusercontent.com/47137598/53194311-141d2180-3639-11e9-845f-1e1dccb3fd3b.jpg)
+
 Sketch 2
-![](https://user-images.githubusercontent.com/47137598/53000085-85987c80-344d-11e9-8689-8244c670c88a.jpg)
+![](https://user-images.githubusercontent.com/47137598/53194352-2c8d3c00-3639-11e9-9f73-7f4da68bdc8a.jpg)
 Sketch 3
-![](https://user-images.githubusercontent.com/47137598/53000193-d3ad8000-344d-11e9-95ff-7d153d5f998f.jpg)
+![](https://user-images.githubusercontent.com/47137598/53194443-56def980-3639-11e9-8239-30134b269046.jpg)
 Sketch 4
-![](https://user-images.githubusercontent.com/47137598/53000259-f63f9900-344d-11e9-87d9-b0188724488b.jpg)
+![](https://user-images.githubusercontent.com/47137598/53194475-6eb67d80-3639-11e9-8937-d4fff1d5685a.jpeg)
