@@ -13,12 +13,12 @@ Building block(materials)|Assembling into a castle
 2.The robot should be able to pick the blocks.
 3.The robot should accurately place the blocks.
 ## BLACK BOX REPRESENTATIVE
-![](https://user-images.githubusercontent.com/47137598/52936643-c9727f80-3382-11e9-95a9-687c09f9597e.jpeg)
+![](https://user-images.githubusercontent.com/47137598/53192836-65c3ad00-3635-11e9-9e6d-5638d024f2bb.PNG)
 
 ## FUNCTIONAL TREE
-![](https://user-images.githubusercontent.com/47137598/53000949-84684f00-344f-11e9-897a-f1551c5f6bc2.jpg)
+![](https://user-images.githubusercontent.com/47137598/53192909-91469780-3635-11e9-972f-a7a6ce5c5fe1.PNG)
 ## Glass box
-![](https://user-images.githubusercontent.com/47137598/53001103-e7f27c80-344f-11e9-9c2e-958731a7164b.jpg)
+
 ## MORPHOLOGICAL CHART
 |FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-|-|-|-|-|
