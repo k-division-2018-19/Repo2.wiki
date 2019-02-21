@@ -18,3 +18,64 @@
 |+Score| | |14|11|25|
 |- Score| | |15|28|5|
 |Total| | |-1|-17|25|
+# JUSTIFICATION OF PUGH CHART
+![](https://user-images.githubusercontent.com/47137598/53187540-61919280-3629-11e9-967f-f8f9a5a28a9a.PNG)
+# SELECTED DESIGN
+![](https://user-images.githubusercontent.com/47137598/53187707-ba612b00-3629-11e9-9e7e-3130f35b5850.jpeg)
+# LIST OF SUBSYSTEM
+|SR.NO|SUBSYSTEM|
+|-|-|
+|1.|USER AUTHENTICATION|
+|2.|PICK AND CARRY THE BLOCK|
+|3.|PLACE THE BLOCK AT APPROPRIATE LOCATION|
+|4.|RETURN TO THE INITIAL POSITION|
+# SYSTEM INTERACTION TABLE
+## SYSTEM INTERACTION 1
+| |SUBSYSTEM 2|SUBSYSTEM 3|SUBSYSTEM 4|
+|-|-|-|-|
+|Energy interaction|YES|NO|NO|
+|Data Interaction|YES|YES|YES|
+|Material Interaction|NO|NO|NO|
+|Spatial Interaction|NO|NO|NO|.
+
+Subsystem provides supply to the robot to perform subsystem 2 in form of energy.
+
+Subsystem 1 provides data in form of code to the subsystem 2.
+
+Subsystem 1 provides data to subsystem 3 & 4 so that it can perform function.
+ ## SYSTEM INTERACTION 2
+| |SUBSYSTEM 1|SUBSYSTEM 3|SUBSYSTEM 4|
+|-|-|-|-|
+|Energy interaction|NO|NO|NO|
+|Data Interaction|YES|NO|NO|
+|Material Interaction|NO|YES|NO|
+|Spatial Interaction|NO|YES|NO|.
+
+Subsystem 2 takes data from subsystem 1 on implements on it.
+
+Subsystem 2 gives the material to system 3 in form of blocks.
+
+Subsystem 2 & 3 are interrelated physically with each other.
+## SYSTEM INTERACTION 3
+| |SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 4|
+|-|-|-|-|
+|Energy interaction|NO|NO|NO|
+|Data Interaction|YES|NO|NO|
+|Material Interaction|NO|YES|NO|
+|Spatial Interaction|NO|YES|NO|.
+
+Subsystem 3 takes data from 1 to perform its task.
+
+Subsystem 3 takes material from 2 and is physically interrelated with it as it takes the block from it.
+## SYSTEM INTERACTION 4
+| |SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 3|
+|-|-|-|-|
+|Energy interaction|NO|NO|NO|
+|Data Interaction|YES|NO|NO|
+|Material Interaction|NO|NO|NO|
+|Spatial Interaction|NO|YES|NO|.
+
+Subsystem 4 takes data from 1 & performs task.
+
+Subsystem 4 is interrelated o subsystem 2 physically as it has to move back to original place where blocks were kept.
+
