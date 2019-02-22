@@ -22,6 +22,12 @@
 ![](https://user-images.githubusercontent.com/47137598/53187540-61919280-3629-11e9-967f-f8f9a5a28a9a.PNG)
 # SELECTED DESIGN
 ![](https://user-images.githubusercontent.com/47137598/53187707-ba612b00-3629-11e9-9e7e-3130f35b5850.jpeg)
+# CLUSTERING OF SUBSYSTEMS
+![](https://user-images.githubusercontent.com/47137598/53224267-20859680-369a-11e9-9bc6-2673988e972c.PNG)
+![](https://user-images.githubusercontent.com/47137598/53192552-bf77a780-3634-11e9-928a-0598173789e5.PNG)
+
+
+
 # LIST OF SUBSYSTEM
 |SR.NO|SUBSYSTEM|
 |-|-|
@@ -79,8 +85,7 @@ Subsystem 4 takes data from 1 & performs task.
 
 Subsystem 4 is interrelated o subsystem 2 physically as it has to move back to original place where blocks were kept.
 
-![](https://user-images.githubusercontent.com/47137598/53192552-bf77a780-3634-11e9-928a-0598173789e5.PNG)
-# CLUSTERING OF SUBSYSTEMS
-![](https://user-images.githubusercontent.com/47137598/53224267-20859680-369a-11e9-9bc6-2673988e972c.PNG)
+
+
 
 
