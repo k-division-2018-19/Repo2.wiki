@@ -80,4 +80,7 @@ Subsystem 4 takes data from 1 & performs task.
 Subsystem 4 is interrelated o subsystem 2 physically as it has to move back to original place where blocks were kept.
 
 ![](https://user-images.githubusercontent.com/47137598/53192552-bf77a780-3634-11e9-928a-0598173789e5.PNG)
+# CLUSTERING OF SUBSYSTEMS
+![](https://user-images.githubusercontent.com/47137598/53224267-20859680-369a-11e9-9bc6-2673988e972c.PNG)
+
 
