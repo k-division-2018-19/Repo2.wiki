@@ -31,3 +31,33 @@ Sketch 3
 ![](https://user-images.githubusercontent.com/47137598/53194443-56def980-3639-11e9-8239-30134b269046.jpg)
 Sketch 4
 ![](https://user-images.githubusercontent.com/47137598/53194475-6eb67d80-3639-11e9-8937-d4fff1d5685a.jpeg)
+
+
+
+
+# Concept Generation
+## Problem Definition
+Design a castle building robot which is stable and user interactive, should be affordable and rugged. The dimensions of the robot should be nearly 30cmx30cmx30cm and its weight should not exceed 4 kg. It should be able to pick up geometrical objects and place according to the commands given to it . The cost of the robot should not exceed INR 3500 and it should be completed within 3 months. Robot should be able to turn 360 degrees and pick the block and place where ever necessary. Robot should work wireless that is it should work through Bluetooth. The robot should separate the blocks according to their colour. The user can vary the speed accordingly .Robot should indicate the user once the castle is completely built. 
+
+INPUT|OUTPUT
+|-|-|
+Energy :Electrical energy|Energy: Mechanical energy (construction)
+Material :Blocks used to build|Material: Castle built
+Data:Desired pattern|Data: Desired arrangement.
+
+## FUNCTIONS
+1.	 Robot should identify the location of the blocks.
+2.	Robot should pick and place the blocks as per the commands and rotate  360°.
+3.	Robot should indicate the user once the castle is completely built.
+
+## BLACK BOX REPRESENTATIVE
+![](https://user-images.githubusercontent.com/47137598/53750862-eb1a4d80-3ed0-11e9-910f-e683964d6dbb.PNG)
+
+## FUNCTIONAL TREE
+![](https://user-images.githubusercontent.com/47137598/53750948-26b51780-3ed1-11e9-88a5-9f09e4c7412d.PNG)
+
+## GLASS  BOX  REPRESENTATION
+![](https://user-images.githubusercontent.com/47137598/53751033-5a903d00-3ed1-11e9-81ed-149e85656931.PNG))
+## MORPHOLOGICAL CHART
+![](https://user-images.githubusercontent.com/47137598/53751177-b4910280-3ed1-11e9-8666-2be6f76741fb.PNG)
+## SKETCH 1
