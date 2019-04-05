@@ -1,4 +1,5 @@
 Weights assigned to prioritized objectives
+
 |Objective|Weightage|
 |-|-|
 |Stability|8|
