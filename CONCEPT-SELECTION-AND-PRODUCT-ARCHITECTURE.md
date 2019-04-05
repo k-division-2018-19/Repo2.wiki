@@ -17,7 +17,7 @@
 |Maintenance|5|D|+|+|-|
 |+Score| | |14|11|25|
 |- Score| | |15|28|5|
-|Total| | |-1|-17|25|
+|Total| | |-1|-17|20|
 # JUSTIFICATION OF PUGH CHART
 ![](https://user-images.githubusercontent.com/47137598/53187540-61919280-3629-11e9-967f-f8f9a5a28a9a.PNG)
 # SELECTED DESIGN
@@ -44,11 +44,13 @@
 |Material Interaction|NO|NO|NO|
 |Spatial Interaction|NO|NO|NO|.
 
-Subsystem provides supply to the robot to perform subsystem 2 in form of energy.
+Subsystem 1 provides supply to the robot to perform subsystem 2 in form of electrical energy.
 
-Subsystem 1 provides data in form of code to the subsystem 2.
+Subsystem 1 provides data(pattern) to subsystem 2.
 
-Subsystem 1 provides data to subsystem 3 & 4 so that it can perform function.
+Subsystem 1 provides data(pattern) to subsystem 3 so that robot can perform accordingly.
+
+Subsystem 1 provides data(command) to subsystem 4 so that it can perform function.
  ## SYSTEM INTERACTION 2
 | |SUBSYSTEM 1|SUBSYSTEM 3|SUBSYSTEM 4|
 |-|-|-|-|
@@ -57,9 +59,9 @@ Subsystem 1 provides data to subsystem 3 & 4 so that it can perform function.
 |Material Interaction|NO|YES|NO|
 |Spatial Interaction|NO|YES|NO|.
 
-Subsystem 2 takes data from subsystem 1 on implements on it.
+Subsystem 2 takes data(pattern) from subsystem 1 and implements on it.
 
-Subsystem 2 gives the material to system 3 in form of blocks.
+Subsystem 2 gives the material(blocks) to system 3.
 
 Subsystem 2 & 3 are interrelated physically with each other.
 ## SYSTEM INTERACTION 3
@@ -70,9 +72,9 @@ Subsystem 2 & 3 are interrelated physically with each other.
 |Material Interaction|NO|YES|NO|
 |Spatial Interaction|NO|YES|NO|.
 
-Subsystem 3 takes data from 1 to perform its task.
+Subsystem 3 takes data(pattern) from 1 to perform its task.
 
-Subsystem 3 takes material from 2 and is physically interrelated with it as it takes the block from it.
+Subsystem 3 takes material(blocks) from subsystem 2 and is physically interrelated with it.
 ## SYSTEM INTERACTION 4
 | |SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 3|
 |-|-|-|-|
@@ -81,9 +83,9 @@ Subsystem 3 takes material from 2 and is physically interrelated with it as it t
 |Material Interaction|NO|NO|NO|
 |Spatial Interaction|NO|YES|NO|.
 
-Subsystem 4 takes data from 1 & performs task.
+Subsystem 4 takes data(command) from subsystem 1 & performs task.
 
-Subsystem 4 is interrelated o subsystem 2 physically as it has to move back to original place where blocks were kept.
+Subsystem 4 is interrelated to subsystem 2 physically as it has to move back to original place where blocks were kept.
 
 
 
