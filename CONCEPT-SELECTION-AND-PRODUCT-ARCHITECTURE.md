@@ -21,7 +21,7 @@
 # JUSTIFICATION OF PUGH CHART
 ![](https://user-images.githubusercontent.com/47137598/53187540-61919280-3629-11e9-967f-f8f9a5a28a9a.PNG)
 # SELECTED DESIGN
-![](![WhatsApp Image 2019-03-26 at 14 38 24](https://user-images.githubusercontent.com/47099146/55617877-c1e02c00-57b2-11e9-9250-1c585ba1c72a.jpeg))
+![WhatsApp Image 2019-03-26 at 14 38 24](https://user-images.githubusercontent.com/47099146/55617877-c1e02c00-57b2-11e9-9250-1c585ba1c72a.jpeg)
 
 # CLUSTERING OF SUBSYSTEMS
 ![](https://user-images.githubusercontent.com/47137598/53224267-20859680-369a-11e9-9bc6-2673988e972c.PNG)
