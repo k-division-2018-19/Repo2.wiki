@@ -1,4 +1,4 @@
-#  Weights assigned to prioritized objectives
+ Weights assigned to prioritized objectives
 |Objective|Weightage|
 |-|-|
 |Stability|8|
@@ -24,7 +24,7 @@
 ![WhatsApp Image 2019-03-26 at 14 38 24](https://user-images.githubusercontent.com/47099146/55617877-c1e02c00-57b2-11e9-9250-1c585ba1c72a.jpeg)
 
 # CLUSTERING OF SUBSYSTEMS
-![](https://user-images.githubusercontent.com/47137598/53224267-20859680-369a-11e9-9bc6-2673988e972c.PNG)
+(![nikita PNG](https://user-images.githubusercontent.com/47099146/55621385-f657e600-57ba-11e9-9098-2d123cb094d2.png))
 ![](https://user-images.githubusercontent.com/47137598/53192552-bf77a780-3634-11e9-928a-0598173789e5.PNG)
 
 
