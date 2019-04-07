@@ -30,7 +30,6 @@ Sketch 2
 Sketch 3
 ![](https://user-images.githubusercontent.com/47137598/53194443-56def980-3639-11e9-8239-30134b269046.jpg)
 Sketch 4
-![](https://user-images.githubusercontent.com/47137598/53194475-6eb67d80-3639-11e9-8937-d4fff1d5685a.jpeg)
 
 
 
