@@ -1,4 +1,4 @@
-# Concept Generation
+## Concept Generation
 ## Problem Definition
 Design a castle building robot which should build a castle with precision and accuracy. The robot should lift a min of 200 gms weight(blocks).It robot should be portable,detect blocks, lift them and place the blocks in a precise location. The robot should have 360° rotation.The robot should be semi automatic and should be controlled with a wireless device.
 
@@ -60,4 +60,4 @@ Data:Desired pattern|Data: Desired arrangement.
 ## MORPHOLOGICAL CHART
 ![](https://user-images.githubusercontent.com/47137598/53751177-b4910280-3ed1-11e9-8666-2be6f76741fb.PNG)
 ## SKETCH 1
-
+![WhatsApp Image 2019-04-07 at 15 04 50](https://user-images.githubusercontent.com/47099146/55681732-7612bb80-5947-11e9-86bd-a28d39f880f6.jpeg)
