@@ -30,7 +30,7 @@ Sketch 2
 Sketch 3
 ![](https://user-images.githubusercontent.com/47137598/53194443-56def980-3639-11e9-8239-30134b269046.jpg)
 Sketch 4
-
+(![WhatsApp Image 2019-03-26 at 14 38 24](https://user-images.githubusercontent.com/47099146/55681620-f3d5c780-5945-11e9-9265-497e53d4e2d1.jpeg)
 
 
 
@@ -60,3 +60,4 @@ Data:Desired pattern|Data: Desired arrangement.
 ## MORPHOLOGICAL CHART
 ![](https://user-images.githubusercontent.com/47137598/53751177-b4910280-3ed1-11e9-8666-2be6f76741fb.PNG)
 ## SKETCH 1
+
