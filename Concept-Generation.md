@@ -63,3 +63,6 @@ Data:Desired pattern|Data: Desired arrangement.
 ![WhatsApp Image 2019-04-07 at 15 04 50](https://user-images.githubusercontent.com/47099146/55681732-7612bb80-5947-11e9-86bd-a28d39f880f6.jpeg)
 ## SKETCH 2
 ![WhatsApp Image 2019-04-07 at 15 15 59](https://user-images.githubusercontent.com/47099146/55681811-40ba9d80-5948-11e9-99eb-42ff25c76a0e.jpeg)
+## SKETCH 3
+(![WhatsApp Image 2019-04-07 at 15 26 53](https://user-images.githubusercontent.com/47099146/55681971-1ec21a80-594a-11e9-8ec3-ae486df0cab3.jpeg)
+## SKETCH 4
