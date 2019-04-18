@@ -11,6 +11,7 @@
 ## SUBSYSTEM 3 : PLACE THE BLOCK
 ## 3D Model
 ## Flowchart
+[flowcart 3](https://user-images.githubusercontent.com/47099146/56349270-d32f2c80-61e5-11e9-8a21-7bc258586d17.png)
 ## Circuit Diagram
 ## Bill of Materials
 ## SUBSYSTEM 4 : RETURN TO INITIAL POSITION
