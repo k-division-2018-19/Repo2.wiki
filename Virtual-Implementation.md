@@ -13,6 +13,7 @@
 ![f2](https://user-images.githubusercontent.com/47099146/56753532-59301200-67a8-11e9-957a-2d51be853a62.png)
 ## Circuit Diagram
 ## Bill of Materials
+![bom 2](https://user-images.githubusercontent.com/47099146/56754112-d740e880-67a9-11e9-96a2-78f95648c078.png)
 ## SUBSYSTEM 3 : PLACE THE BLOCK
 ## 3D Model
 ## Flowchart
