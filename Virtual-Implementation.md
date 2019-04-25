@@ -27,4 +27,4 @@
 ![f4](https://user-images.githubusercontent.com/47099146/56351808-88b0ae80-61eb-11e9-89e3-126cda2ca2c6.png)
 ## Circuit Diagram
 ## Bill of Materials
-
+![new bom 3](https://user-images.githubusercontent.com/47099146/56754421-9d241680-67aa-11e9-9235-218b4bbd3ffd.png)
