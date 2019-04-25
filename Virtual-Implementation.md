@@ -10,6 +10,7 @@
 ## 3D Model
 ![round claw](https://user-images.githubusercontent.com/47099146/56352439-e396d580-61ec-11e9-974a-ec6f946357ec.png)
 ## Flowchart
+![f2](https://user-images.githubusercontent.com/47099146/56753532-59301200-67a8-11e9-957a-2d51be853a62.png)
 ## Circuit Diagram
 ## Bill of Materials
 ## SUBSYSTEM 3 : PLACE THE BLOCK
