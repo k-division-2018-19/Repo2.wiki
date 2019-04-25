@@ -5,7 +5,7 @@
 ![f1](https://user-images.githubusercontent.com/47099146/56351669-438c7c80-61eb-11e9-88e8-84f2354ba3cc.png)
 ## Circuit Diagram
 ## Bill of Materials
-
+![new bom1](https://user-images.githubusercontent.com/47099146/56754038-9cd74b80-67a9-11e9-896d-bd5c707d5d4b.png)
 ## SUBSYSTEM 2 : PICK AND CARRY THE BLOCK
 ## 3D Model
 ![round claw](https://user-images.githubusercontent.com/47099146/56352439-e396d580-61ec-11e9-974a-ec6f946357ec.png)
