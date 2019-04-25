@@ -20,7 +20,7 @@
 ![flowcart 3](https://user-images.githubusercontent.com/47099146/56349270-d32f2c80-61e5-11e9-8a21-7bc258586d17.png)
 ## Circuit Diagram
 ## Bill of Materials
-
+![new bom 4](https://user-images.githubusercontent.com/47099146/56754343-66e69700-67aa-11e9-9981-a057c4ecf70c.png)
 ## SUBSYSTEM 4 : RETURN TO INITIAL POSITION
 ## 3D Model
 ## Flowchart
