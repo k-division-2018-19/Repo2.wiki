@@ -16,4 +16,4 @@ The MIT app sends their signals to arduino mega 2560 through bluetooth. By the s
 
 ## Testing phase
 ## Functionality Test Report  
-
+ After uploading the program in arduino mega 2560 and creating the app we tested whether our subsystem is functioning as per required or not. When we commanded the bot using the buttons of MIT app, the bot was working exactly what was commanded as 1->move front, 2->move backwards, 3->move left, 4->move right, 5->stop and hence we proceeded to our next subsystem.
