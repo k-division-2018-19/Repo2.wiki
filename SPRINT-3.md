@@ -1,4 +1,4 @@
-## Name of the subsystem : PICK AND CARRY THE BLOCK
+## Name of the subsystem : PLACE THE BLOCK APPROPRIATLY
 ## Fabrication Details:
 ## Interaction details:
 1.Material Interaction:
