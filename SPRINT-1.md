@@ -1,3 +1,4 @@
+## Building phase
 ## Name of the subsystem : User Authentication
 ## Fabrication Details:
 ## Base:
@@ -10,6 +11,9 @@
 The MIT app sends their signals to arduino mega 2560 through bluetooth. By the signals sent, arduino mega 2560 runs the program as per the commands given.
 ## 3.Energy Interaction:
  12 V battery is used to supply power to the DC motors and 5 V battery is used to supply power to arduino. 
+## Program
 ## Photo of the subsystem
- 
+
+## Testing phase
+## Functionality Test Report  
 
