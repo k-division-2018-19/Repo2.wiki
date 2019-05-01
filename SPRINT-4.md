@@ -1,4 +1,4 @@
-## Name of the subsystem : PICK AND CARRY THE BLOCK
+## Name of the subsystem : RETURN TO INITIAL POSITION
 ## Fabrication Details:
 ## Interaction details:
 1.Material Interaction:
