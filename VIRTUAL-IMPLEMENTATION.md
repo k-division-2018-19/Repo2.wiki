@@ -1,6 +1,6 @@
 ## SUBSYSTEM 1 : USER AUTHENTICATION
 ## 3D Model
-![basement](https://user-images.githubusercontent.com/47099146/56353061-302ee080-61ee-11e9-9927-d98b72d5557c.png)
+
 ## Flowchart
 ![f1](https://user-images.githubusercontent.com/47099146/56351669-438c7c80-61eb-11e9-88e8-84f2354ba3cc.png)
 ## Circuit Diagram
@@ -8,7 +8,7 @@
 ![new bom1](https://user-images.githubusercontent.com/47099146/56754038-9cd74b80-67a9-11e9-896d-bd5c707d5d4b.png)
 ## SUBSYSTEM 2 : PICK AND CARRY THE BLOCK
 ## 3D Model
-![round claw](https://user-images.githubusercontent.com/47099146/56352439-e396d580-61ec-11e9-974a-ec6f946357ec.png)
+
 ## Flowchart
 ![f2](https://user-images.githubusercontent.com/47099146/56753532-59301200-67a8-11e9-957a-2d51be853a62.png)
 ## Circuit Diagram
