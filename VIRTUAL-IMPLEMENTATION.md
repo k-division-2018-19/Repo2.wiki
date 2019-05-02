@@ -16,6 +16,7 @@
 ![bom 2](https://user-images.githubusercontent.com/47099146/56754112-d740e880-67a9-11e9-96a2-78f95648c078.png)
 ## SUBSYSTEM 3 : PLACE THE BLOCK
 ## 3D Model
+![round 3D](https://user-images.githubusercontent.com/47099146/57087816-876c9f00-6d1e-11e9-8527-2a9729b0c40f.jpg)
 ## Flowchart
 ![flowcart 3](https://user-images.githubusercontent.com/47099146/56349270-d32f2c80-61e5-11e9-8a21-7bc258586d17.png)
 ## Circuit Diagram
