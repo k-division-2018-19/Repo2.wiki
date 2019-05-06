@@ -24,11 +24,9 @@
 
 ## SUBSYSTEM 3 : PLACE THE BLOCK
 ## 3D Model
-![arm 3D](https://user-images.githubusercontent.com/47099146/57242056-1e539700-7050-11e9-88af-ef40841f9312.jpg)
-
+![arm 3D](https://user-images.githubusercontent.com/47099146/57243309-717b1900-7053-11e9-8512-ed455873f478.jpg)
 ## Flowchart
-![flowcart 3](https://user-images.githubusercontent.com/47099146/57243009-a33fb000-7052-11e9-8c0c-f7de62500fba.png)
+![f3](https://user-images.githubusercontent.com/47099146/57243392-a8512f00-7053-11e9-81ca-3a2cb2db932a.png)
 ## Circuit Diagram
 ## Bill of Materials
-![bom 3](https://user-images.githubusercontent.com/47099146/57242959-83a88780-7052-11e9-9082-0ec61e3c9250.jpg)
-
+![bom 3](https://user-images.githubusercontent.com/47099146/57243468-d898cd80-7053-11e9-9c5c-f69936a452da.jpg)
