@@ -24,16 +24,11 @@
 
 ## SUBSYSTEM 3 : PLACE THE BLOCK
 ## 3D Model
-![round 3D](https://user-images.githubusercontent.com/47099146/57087816-876c9f00-6d1e-11e9-8527-2a9729b0c40f.jpg)
+![arm 3D](https://user-images.githubusercontent.com/47099146/57242056-1e539700-7050-11e9-88af-ef40841f9312.jpg)
+
 ## Flowchart
-![flowcart 3](https://user-images.githubusercontent.com/47099146/56349270-d32f2c80-61e5-11e9-8a21-7bc258586d17.png)
+![flowcart 3](https://user-images.githubusercontent.com/47099146/57243009-a33fb000-7052-11e9-8c0c-f7de62500fba.png)
 ## Circuit Diagram
 ## Bill of Materials
-![new bom 4](https://user-images.githubusercontent.com/47099146/56754343-66e69700-67aa-11e9-9981-a057c4ecf70c.png)
-## SUBSYSTEM 4 : RETURN TO INITIAL POSITION
-## 3D Model
-## Flowchart
-![f4](https://user-images.githubusercontent.com/47099146/56351808-88b0ae80-61eb-11e9-89e3-126cda2ca2c6.png)
-## Circuit Diagram
-## Bill of Materials
-![new bom 3](https://user-images.githubusercontent.com/47099146/56754421-9d241680-67aa-11e9-9235-218b4bbd3ffd.png)
+![bom 3](https://user-images.githubusercontent.com/47099146/57242959-83a88780-7052-11e9-9082-0ec61e3c9250.jpg)
+
