@@ -25,7 +25,7 @@ Weights assigned to prioritized objectives
 ![WhatsApp Image 2019-03-26 at 14 38 24](https://user-images.githubusercontent.com/47099146/55617877-c1e02c00-57b2-11e9-9250-1c585ba1c72a.jpeg)
 
 # CLUSTERING OF SUBSYSTEMS
-
+![subsystems](https://user-images.githubusercontent.com/47099146/57228021-6bc00c00-7030-11e9-975c-6078fc1bd893.png)
 ![](https://user-images.githubusercontent.com/47137598/53192552-bf77a780-3634-11e9-928a-0598173789e5.PNG)
 
 
@@ -36,11 +36,10 @@ Weights assigned to prioritized objectives
 |1.|USER AUTHENTICATION|
 |2.|PICK AND CARRY THE BLOCK|
 |3.|PLACE THE BLOCK AT APPROPRIATE LOCATION|
-|4.|RETURN TO THE INITIAL POSITION|
 # SYSTEM INTERACTION TABLE
 ## SYSTEM INTERACTION 1
-| |SUBSYSTEM 2|SUBSYSTEM 3|SUBSYSTEM 4|
-|-|-|-|-|
+| |SUBSYSTEM 2|SUBSYSTEM 3|
+|-|-|-|
 |Energy interaction|YES|NO|NO|
 |Data Interaction|YES|YES|YES|
 |Material Interaction|NO|NO|NO|
