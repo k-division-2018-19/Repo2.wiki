@@ -9,9 +9,11 @@ Building pattern|Proper arrangement
 Building block(materials)|Assembling into a castle
 
 ## List of functions of systems
-1.The robot must Sense the blocks .
-2.The robot should be able to pick the blocks.
-3.The robot should accurately place the blocks.
+
+1. It should be able to pick up the geometrical objects and place according to the commands given to it.
+2. Robot should be able to turn 180°.
+3. Robot should work wireless (bluetooth).
+4. The user can vary the speed accordingly.
 ## BLACK BOX REPRESENTATIVE
 ![](https://user-images.githubusercontent.com/47137598/53192836-65c3ad00-3635-11e9-9e6d-5638d024f2bb.PNG)
 
