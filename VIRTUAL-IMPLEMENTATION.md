@@ -3,7 +3,8 @@
 ![base 3D new](https://user-images.githubusercontent.com/47099146/57230988-3bc83700-7037-11e9-97fb-bfec03fe06c4.jpg)
 
 ## Flowchart
-![f1](https://user-images.githubusercontent.com/47099146/56351669-438c7c80-61eb-11e9-88e8-84f2354ba3cc.png)
+![f1](https://user-images.githubusercontent.com/47099146/57231106-7df17880-7037-11e9-9baa-b34a8bf3e851.png)
+
 ## Circuit Diagram
 ## Bill of Materials
 ![new bom1](https://user-images.githubusercontent.com/47099146/56754038-9cd74b80-67a9-11e9-896d-bd5c707d5d4b.png)
