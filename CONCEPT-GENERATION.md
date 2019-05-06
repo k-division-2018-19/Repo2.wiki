@@ -24,17 +24,15 @@ Building block(materials)|Assembling into a castle
 ## MORPHOLOGICAL CHART
 ![](https://user-images.githubusercontent.com/47137598/53194173-c43e5a80-3638-11e9-97a3-ed2409f8909f.PNG)
 ## Sketches
-### Sketch 1
+## Sketch 1
 ![](https://user-images.githubusercontent.com/47137598/53194311-141d2180-3639-11e9-845f-1e1dccb3fd3b.jpg)
 
-Sketch 2
+## Sketch 2
 ![](https://user-images.githubusercontent.com/47137598/53194352-2c8d3c00-3639-11e9-9f73-7f4da68bdc8a.jpg)
-Sketch 3
+## Sketch 3
 ![](https://user-images.githubusercontent.com/47137598/53194443-56def980-3639-11e9-8239-30134b269046.jpg)
-Sketch 4
-(![WhatsApp Image 2019-03-26 at 14 38 24](https://user-images.githubusercontent.com/47099146/55681620-f3d5c780-5945-11e9-9265-497e53d4e2d1.jpeg)
-
-
+## Sketch 4
+![2](https://user-images.githubusercontent.com/47099146/57229108-f73a9c80-7032-11e9-9edc-6f3e4cdc3890.jpg)
 
 # Concept Generation
 ## Problem Definition
