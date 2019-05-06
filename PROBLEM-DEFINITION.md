@@ -48,29 +48,27 @@ Rugged|0|0|0|***|0
 2.	User-interaction
 3.	Affordable
 4.	Rugged
-
+5.      Portable
 ## Problem Definition version 1.1
 
-### "Design a castle building robot which is stable and user interactive , should be affordable and rugged."
-
+### "Design a castle building robot which is stable, user interactive and should be affordable, portable as well as rugged".
 ## 1.3 Identify Constraints
 
 1.	Weight of the Robot should not exceed 4 Kg.
-2.	Dimensions of the robot should be nearly 30X30X30 cm.
+2.	Dimensions of the robot should be nearly 30cmX30cmX30cm.
 3.	The cost of the robot should not exceed Rs 3500.
-4.	The project should be completed within 3 months .
+4.	The robot should lift a minimum of 200 grams weight.
 
 ## Problem Definition version 1.2
 
-### "Design a castle building robot which is stable and user interactive, should be affordable and rugged. The dimensions of the robot should be nearly 30x30x30cm and its weight should not exceed 4 kg. The cost of the robot should not exceed INR 3500 and it should be completed within 3 months."
-
+### "Design a castle building robot which is stable, user interactive and should be affordable, portable as well as rugged. The dimensions of the robot should be nearly 30cmx30cmx30cm and its weight should not exceed 4 kilograms. The robot should lift a minimum of 200 grams weight. The cost of the robot should not exceed INR 3500".
+ 
 ## 1.4 Establish functions
 
-1.	Robot should be able to turn 360 degrees.
+1.	Robot should be able to turn 180°
 2.	Robot should work wireless (Bluetooth).       
-3.      The robot should separate the blocks according to their shapes.
-4.      The user can vary the speed  accordingly.
-5.      Robot should indicate the user once the castle is completely built.
+3.      The user can vary the speed  accordingly.
+4.      It should be able to pick up the geometrical objects and place according to the commands given to it.
 ## Problem Definition version 1.3
 
-### "Design a castle building robot which is stable and user interactive,should be affordable and rugged. The dimensions of the robot should be nearly 30cmx30cmx30cm and its weight should not exceed 4 kg. It should be able to pick up geometrical objects and place according to the commands given to it . The cost of the robot should not exceed INR 3500 and it should be completed within 3 months. Robot should be able to turn 180 degrees and pick the block and place where ever necessary.Robot should work wireless that is it should work through bluetooth. The robot should separate the blocks according to their sizes like cube, square, triangle etc.. The user can vary the speed  accordingly.Robot should indicate the user once the castle is completely built.
+### "Design a castle building robot which is stable, user interactive and should be affordable, portable as well as rugged. The dimensions of the robot should be nearly 30cmx30cmx30cm and its weight should not exceed 4 kilograms. The robot should lift a minimum of 200 grams weight. The cost of the robot should not exceed INR 3500. It should be able to pick up the geometrical objects and place according to the commands given to it. Robot should be able to turn 180° and pick the block and place where ever necessary. Robot should work wireless that is, it should work through bluetooth. The user can vary the speed accordingly".
