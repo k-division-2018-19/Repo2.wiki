@@ -6,8 +6,10 @@
 ![f1](https://user-images.githubusercontent.com/47099146/57231106-7df17880-7037-11e9-9baa-b34a8bf3e851.png)
 
 ## Circuit Diagram
+
 ## Bill of Materials
-![new bom1](https://user-images.githubusercontent.com/47099146/56754038-9cd74b80-67a9-11e9-896d-bd5c707d5d4b.png)
+![bom 1](https://user-images.githubusercontent.com/47099146/57231609-71b9eb00-7038-11e9-8943-56e8e97056f2.png)
+
 ## SUBSYSTEM 2 : PICK AND CARRY THE BLOCK
 ## 3D Model
 ![gripper 3D](https://user-images.githubusercontent.com/47099146/57087669-32c92400-6d1e-11e9-8af6-02e3368349ca.jpg)
