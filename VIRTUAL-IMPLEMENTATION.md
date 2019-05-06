@@ -20,7 +20,8 @@
 ## Circuit Diagram
 
 ## Bill of Materials
-![last bom 2](https://user-images.githubusercontent.com/47099146/57089304-cf40f580-6d21-11e9-8f48-2fc296826a63.png)
+![bom 2](https://user-images.githubusercontent.com/47099146/57241844-95d4f680-704f-11e9-93b8-e1a88d4b1e66.png)
+
 ## SUBSYSTEM 3 : PLACE THE BLOCK
 ## 3D Model
 ![round 3D](https://user-images.githubusercontent.com/47099146/57087816-876c9f00-6d1e-11e9-8527-2a9729b0c40f.jpg)
