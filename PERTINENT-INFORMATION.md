@@ -5,7 +5,7 @@ With many end-of-arm-tooling options available, pick and place robots can be cus
 An increase in output with a pick and place robot system offer long-term savings to companies. With the advancements in technology and affordability of robots, more pick and place robotic cells are being installed for automation applications.
 A pick and place robot is the one which is used to pick up an object and place it in the desired location. It can be a cylindrical robot providing movement in horizontal, vertical and rotational axes, a spherical robot providing two rotational and one linear movement, an articulate robot or a scara robot (fixed robots with 3 vertical axes rotary arms).
 Advantages
-# Sources# 
+## Sources 
 1.	Debroh Levine Gera (2003).Ancient Greek Ideas on speech, Langauages, and Civilization.ISBN978-0-19-925616-7.Retrived 31 December 2007
 2.	Currie, Adam (1999).”The History of Robotics”.Retrived 10 september 2007.
 3.	How do RC servos Work?http//www.remodelrevies.com/howservoswork02.shtml
@@ -23,13 +23,14 @@ Before moving further, let us see few reasons why pick and place robots are pref
 • They are accurate.
 • They increase the safety of the working environment and actually never get tired.
 
-# 2. TYPES OF CASTLE BUILDING ROBOTS:
+## 2. TYPES OF CASTLE BUILDING ROBOTS:
 ## a. Robotic Arm:
 Probably the most common type of pick and place robot is the robotic arm type; which typically come as 5 axis robots for standard pick and place application in plane, or 6 axis robots for more complex applications where the products needs twisting from the horizontal ![Robotic Arm(https://www.granta-automation.co.uk)
 ![](http://www.stemrobo.com/wp-content/uploads/2014/07/images.jpg)
-## b. Cartesian: The cartesian robot is also a very common type of pick and place robot, that used to be cheaper, but is now not so commonly installed apart from for injection moulding machines. 
+## b. Cartesian: 
+The cartesian robot is also a very common type of pick and place robot, that used to be cheaper, but is now not so commonly installed apart from for injection moulding machines. 
 ![](https://www.elprocus.com/wp-content/uploads/2013/09/Pick-and-Place-Robot.jpg) 
-## c.Delta
+## c. Delta
 Delta robots are mounted above conveyors and are typically used for high speed pick and place applications.
  
 ## d. Fast Pick
@@ -38,9 +39,9 @@ Fast pick robots are also another option for fast pick and place applications; w
 ## e. Collaborative
 In recent years a wide range of different types of collaborative robots have hit the market and these are becoming increasingly used in industrial applications, but they are mostly smaller, slower robots with less of the complex functionality available. This limits their usefulness for some applications.
  
-# INSTALLATION OF THIS ROBOTS:
+## INSTALLATION OF THIS ROBOTS:
 Installing and commissioning robotic systems requires a wide range of skilled automation engineers; from robot programmers and PLC programmers through to mechanical engineers and CAD design engineers.
-TYPES OF ROBOTIC PICKS:
+## TYPES OF ROBOTIC PICKS:
 Small Robotic Pick and Place System
 Small robotic pick and place systems are usually used where the product is small, and the distance that the product needs to be moved is short. Some example applications where a small pick and place system would be appropriate include; packing chocolates into boxes, transferring small items from a conveyor to a tray or conveyor, placing components into a circuit board and orientation of small parts.
 Medium Robotic Pick and Place System
@@ -88,9 +89,9 @@ Before moving further, let us see few reasons why pick and place robots are pref
  
 # INSTALLATION OF THIS ROBOTS:
 Installing and commissioning robotic systems requires a wide range of skilled automation engineers; from robot programmers and PLC programmers through to mechanical engineers and CAD design engineers.
-# TYPES OF ROBOTIC PICKS:
-# # Small castle building robot
-# # Small robotic castle building systems are usually used where the product is small, and the distance that the product needs to be moved is short. Some example applications where a small pick and place system would be appropriate include; packing chocolates into boxes, transferring small items from a conveyor to a tray or conveyor, placing components into a circuit board and orientation of small parts.
+## TYPES OF ROBOTIC PICKS:
+## Small castle building robot
+ Small robotic castle building systems are usually used where the product is small, and the distance that the product needs to be moved is short. Some example applications where a small pick and place system would be appropriate include; packing chocolates into boxes, transferring small items from a conveyor to a tray or conveyor, placing components into a circuit board and orientation of small parts.
 ## Medium Robotic castle building System
 Medium pick and place robots are usually used where the product is larger and needs to be moved over a longer distance, or where there are multiple smaller pick and place applications that come together. Some example applications of a medium pick and place system include; moving products between machines, movement of products within a food production process, and assembly of components.
 ## Large Robotic castle building System
