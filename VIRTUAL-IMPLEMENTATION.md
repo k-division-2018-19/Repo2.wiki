@@ -12,10 +12,13 @@
 
 ## SUBSYSTEM 2 : PICK AND CARRY THE BLOCK
 ## 3D Model
-![gripper 3D](https://user-images.githubusercontent.com/47099146/57087669-32c92400-6d1e-11e9-8af6-02e3368349ca.jpg)
+![gripper new](https://user-images.githubusercontent.com/47099146/57231787-decd8080-7038-11e9-91dc-660a6553d6be.jpg)
+
 ## Flowchart
 ![f2](https://user-images.githubusercontent.com/47099146/56753532-59301200-67a8-11e9-957a-2d51be853a62.png)
+
 ## Circuit Diagram
+
 ## Bill of Materials
 ![last bom 2](https://user-images.githubusercontent.com/47099146/57089304-cf40f580-6d21-11e9-8f48-2fc296826a63.png)
 ## SUBSYSTEM 3 : PLACE THE BLOCK
