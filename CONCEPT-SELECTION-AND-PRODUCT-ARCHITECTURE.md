@@ -25,7 +25,7 @@ Weights assigned to prioritized objectives
 ![WhatsApp Image 2019-03-26 at 14 38 24](https://user-images.githubusercontent.com/47099146/55617877-c1e02c00-57b2-11e9-9250-1c585ba1c72a.jpeg)
 
 # CLUSTERING OF SUBSYSTEMS
-![subsystems](https://user-images.githubusercontent.com/47099146/57228021-6bc00c00-7030-11e9-975c-6078fc1bd893.png)
+![12](https://user-images.githubusercontent.com/47099146/57230531-30284080-7036-11e9-9f37-56e9da743d40.png)
 ![](https://user-images.githubusercontent.com/47137598/53192552-bf77a780-3634-11e9-928a-0598173789e5.PNG)
 
 
