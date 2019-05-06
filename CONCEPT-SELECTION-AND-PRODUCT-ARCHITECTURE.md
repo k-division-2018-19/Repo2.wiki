@@ -33,17 +33,17 @@ Weights assigned to prioritized objectives
 # LIST OF SUBSYSTEM
 |SR.NO|SUBSYSTEM|
 |-|-|
-|1.|USER AUTHENTICATION|
+|1.|USER AUTHENTICATION AND MOVEMENT|
 |2.|PICK AND CARRY THE BLOCK|
 |3.|PLACE THE BLOCK AT APPROPRIATE LOCATION|
 # SYSTEM INTERACTION TABLE
 ## SYSTEM INTERACTION 1
 | |SUBSYSTEM 2|SUBSYSTEM 3|
 |-|-|-|
-|Energy interaction|YES|NO|NO|
-|Data Interaction|YES|YES|YES|
-|Material Interaction|NO|NO|NO|
-|Spatial Interaction|NO|NO|NO|.
+|Energy interaction|YES|NO|
+|Data Interaction|YES|YES|
+|Material Interaction|NO|NO|
+|Spatial Interaction|NO|NO|
 
 Subsystem 1 provides supply to the robot to perform subsystem 2 in form of electrical energy.
 
@@ -51,14 +51,13 @@ Subsystem 1 provides data(pattern) to subsystem 2.
 
 Subsystem 1 provides data(pattern) to subsystem 3 so that robot can perform accordingly.
 
-Subsystem 1 provides data(command) to subsystem 4 so that it can perform function.
  ## SYSTEM INTERACTION 2
-| |SUBSYSTEM 1|SUBSYSTEM 3|SUBSYSTEM 4|
-|-|-|-|-|
-|Energy interaction|NO|NO|NO|
-|Data Interaction|YES|NO|NO|
-|Material Interaction|NO|YES|NO|
-|Spatial Interaction|NO|YES|NO|.
+| |SUBSYSTEM 1|SUBSYSTEM 3|
+|-|-|-|
+|Energy interaction|NO|NO|
+|Data Interaction|YES|NO|
+|Material Interaction|NO|YES|
+|Spatial Interaction|NO|YES|
 
 Subsystem 2 takes data(pattern) from subsystem 1 and implements on it.
 
@@ -66,27 +65,16 @@ Subsystem 2 gives the material(blocks) to system 3.
 
 Subsystem 2 & 3 are interrelated physically with each other.
 ## SYSTEM INTERACTION 3
-| |SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 4|
-|-|-|-|-|
-|Energy interaction|NO|NO|NO|
-|Data Interaction|YES|NO|NO|
-|Material Interaction|NO|YES|NO|
-|Spatial Interaction|NO|YES|NO|.
+| |SUBSYSTEM 1|SUBSYSTEM 2|
+|-|-|-|
+|Energy interaction|NO|NO|
+|Data Interaction|YES|NO|
+|Material Interaction|NO|YES|
+|Spatial Interaction|NO|YES|
 
 Subsystem 3 takes data(pattern) from 1 to perform its task.
 
 Subsystem 3 takes material(blocks) from subsystem 2 and is physically interrelated with it.
-## SYSTEM INTERACTION 4
-| |SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 3|
-|-|-|-|-|
-|Energy interaction|NO|NO|NO|
-|Data Interaction|YES|NO|NO|
-|Material Interaction|NO|NO|NO|
-|Spatial Interaction|NO|YES|NO|.
-
-Subsystem 4 takes data(command) from subsystem 1 & performs task.
-
-Subsystem 4 is interrelated to subsystem 2 physically as it has to move back to original place where blocks were kept.
 
 
 
