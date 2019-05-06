@@ -8,7 +8,7 @@
 ## Circuit Diagram
 
 ## Bill of Materials
-![bom 1](https://user-images.githubusercontent.com/47099146/57231609-71b9eb00-7038-11e9-8943-56e8e97056f2.png)
+![bom 1](https://user-images.githubusercontent.com/47099146/57243199-206b2500-7053-11e9-81e6-b93e1a0eb870.jpg)
 
 ## SUBSYSTEM 2 : PICK AND CARRY THE BLOCK
 ## 3D Model
