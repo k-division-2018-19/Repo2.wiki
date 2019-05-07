@@ -22,7 +22,7 @@ Weights assigned to prioritized objectives
 # JUSTIFICATION OF PUGH CHART
 ![](https://user-images.githubusercontent.com/47137598/53187540-61919280-3629-11e9-967f-f8f9a5a28a9a.PNG)
 # SELECTED DESIGN
-![WhatsApp Image 2019-03-26 at 14 38 24](https://user-images.githubusercontent.com/47099146/55617877-c1e02c00-57b2-11e9-9250-1c585ba1c72a.jpeg)
+![sketch](https://user-images.githubusercontent.com/47099146/57297808-3b3ea780-70ee-11e9-987d-69a53cab0bff.jpeg)
 
 # CLUSTERING OF SUBSYSTEMS
 ![12](https://user-images.githubusercontent.com/47099146/57230531-30284080-7036-11e9-9f37-56e9da743d40.png)
