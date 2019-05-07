@@ -1,7 +1,26 @@
-## Name of the subsystem : PICK AND CARRY THE BLOCK
-## Fabrication Details:
+## Name of the subsystem : Pick and Carry the Block
+## Building Phase
+
+## Fabrication Details
+Gripper is used to pick the blocks and it is made up of acrylin sheet.
+
+## Gripper
+Acrylin sheet is bought to the gripper shape by laser cutting technique and for the movement of gripper two servo motors are used. These servo motors can rotate to 180° (maximum) and the ends of the gripper are covered by rubber insulating tube so as to pick the block firmly. Then the servo motors are connected to arduino mega 2560 by jumper wires and are controlled by the buttons of the  MIT inventor app. These servo motors helps the gripper to grab the block. The gripper and the arm part are joined together by using nuts and bolts.
+
 ## Interaction details:
-1.Material Interaction:
-2.Data Interaction:
-3.Energy Interaction:
+## 1.Material Interaction:
+Components:Servo motors, acrylin sheet, Rubber insulating tube, Arduino mega 2560, jumper wires, nuts and bolts, breadboard.
+
+## 2.Data Interaction:
+Required program is uploaded in arduino IDE. The app created using MIT inventor app, commands the gripper to perform accordingly.The MIT app sends their signals to arduino mega 2560 through bluetooth. By the signals sent, arduino mega 2560 runs the program as per the commands given and hence gripper functions.
+
+## 3.Energy Interaction:
+For arduino mega 2560, a supply of 5 V is provided.
+
+## Program
+
 ## Photo of the subsystem
+
+## Testing Phase
+## Functionality Test Report
+After uploading the program in arduino mega 2560 and creating the app, the sprint was tested and for that the following commands were given to the bot. When the hold button was pressed the two sides of the gripper moved towards each other and tried to hold the block and when the release button was pressed the two sides of the gripper moved apart from each other and tried to release the block. As our sprint was working as per requirement we proceeded to next sprint.
