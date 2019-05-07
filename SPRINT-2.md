@@ -23,4 +23,4 @@ For arduino mega 2560, a supply of 5 V is provided.
 
 ## Testing Phase
 ## Functionality Test Report
-After uploading the program in arduino mega 2560 and creating the app, the sprint was tested and for that the following commands were given to the bot. When the hold button was pressed the two sides of the gripper moved towards each other and tried to hold the block and when the release button was pressed the two sides of the gripper moved apart from each other and tried to release the block. As our sprint was working as per requirement we proceeded to next sprint.
+After uploading the program in arduino mega 2560 and creating the app, the sprint was tested and for that the following commands were given to the bot. When the HOLD button was pressed the two sides of the gripper moved towards each other and tried to hold the block and when the RELEASE button was pressed the two sides of the gripper moved apart from each other and tried to release the block. As our sprint was working as per requirement we proceeded to next sprint.
