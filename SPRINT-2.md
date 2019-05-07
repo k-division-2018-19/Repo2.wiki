@@ -9,7 +9,7 @@ Acrylin sheet is bought to the gripper shape by laser cutting technique and for 
 
 ## Interaction details:
 ## 1.Material Interaction:
-Components:Servo motors, acrylin sheet, Rubber insulating tube, Arduino mega 2560, jumper wires, nuts and bolts, breadboard.
+Components: Servo motors, acrylin sheet, Rubber insulating tube, Arduino mega 2560, jumper wires, nuts and bolts, breadboard,blocks.
 
 ## 2.Data Interaction:
 Required program is uploaded in arduino IDE. The app created using MIT inventor app, commands the gripper to perform accordingly.The MIT app sends their signals to arduino mega 2560 through bluetooth. By the signals sent, arduino mega 2560 runs the program as per the commands given and hence gripper functions.
