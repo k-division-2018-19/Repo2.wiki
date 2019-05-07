@@ -32,7 +32,7 @@ Building block(materials)|Assembling into a castle
 ## Sketch 3
 ![](https://user-images.githubusercontent.com/47137598/53194443-56def980-3639-11e9-8239-30134b269046.jpg)
 ## Sketch 4
-![2](https://user-images.githubusercontent.com/47099146/57229108-f73a9c80-7032-11e9-9edc-6f3e4cdc3890.jpg)
+![sketch](https://user-images.githubusercontent.com/47099146/57297808-3b3ea780-70ee-11e9-987d-69a53cab0bff.jpeg)
 
 # Concept Generation
 ## Problem Definition
