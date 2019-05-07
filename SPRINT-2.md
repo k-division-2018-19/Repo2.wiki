@@ -5,7 +5,7 @@
 No fabrication is required as acrylin sheet is used to build the gripper, which picks the block. 
 
 ## Gripper
-Acrylin sheet is bought to the gripper shape by laser cutting technique and for the movement of gripper two servo motors are used. These servo motors can rotate to 180° (maximum) and the ends of the gripper are covered by rubber insulating tube so as to pick the block firmly. Then the servo motors are connected to arduino mega 2560 by jumper wires and are controlled by the buttons of the  MIT inventor app. These servo motors helps the gripper to grab the block. The gripper and the arm part are joined together by using nuts and bolts.
+Acrylin sheet is bought to the gripper shape by laser cutting technique and for the movement of gripper two servo motors are used. These servo motors can rotate to 180° (maximum) and the ends of the gripper are covered by rubber insulating tube so as to pick the block firmly. Then the servo motors are connected to arduino mega 2560 by jumper wires and are controlled by the buttons of the  MIT inventor app. These servo motors helps the gripper to grab the block. The gripper and the arm part are joined together by using nuts and bolts. Then the bot carries the block to the castle location with the help of mechanism provided in sprint 1.
 
 ## Interaction details:
 ## 1.Material Interaction:
