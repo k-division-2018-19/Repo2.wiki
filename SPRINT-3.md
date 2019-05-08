@@ -4,7 +4,7 @@
 No fabrication plan is required 
 
 ## Arm Part
-Arm is made up of acrylin sheet and is supported by a rotatary part which is made up of foam sheet and acrylin sheet. The arm consists of 2 rectangular acrylin sheets with 4 holes on each, obtained by laser cutting technique. This rotatary part connects the base and the arm. One DC motor is mounted under the base for the rotatary part which helps it to rotate 360° and one DC motor is mounted to some height above the rotatary part for the arm so that it can rotate 360°. This height is maintained with the help of 4 nuts and bolts of M  ,  mm. These two DC motors are connected to two 2-channel relays and then the relays are connected to arduino mega 2560 through jumper wires for the movement. These DC motors helps the arm to move left, right, back, front accordingly. Hence with this movement the arm becomes capable to place the block and build the castle.
+Arm is made up of acrylin sheet and is supported by a rotatary part which is made up of foam sheet and acrylin sheet. The arm consists of 2 rectangular acrylin sheets with 4 holes on each, obtained by laser cutting technique. This rotatary part connects the base and the arm. One DC motor is mounted under the base for the rotatary part which helps it to rotate 360° and one DC motor is mounted to some height above the rotatary part for the arm so that it can rotate 360°. This height is maintained with the help of 4 nuts and bolts. These two DC motors are connected to two 2-channel relays and then the relays are connected to arduino mega 2560 through jumper wires for the movement. These DC motors helps the arm to move left, right, back, front accordingly. Hence with this movement the arm becomes capable to place the block and build the castle.
 
 ## Interaction details:
 ## 1.Material Interaction:
@@ -85,6 +85,7 @@ void armright()
 
 
 ## Photo of the subsystem
+![arm image](https://user-images.githubusercontent.com/47099146/57352322-af2a8f80-7182-11e9-8560-695f0a2a7ec5.jpeg)
 
 ## Testing Phase
 ## Functionality Test Report
