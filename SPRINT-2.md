@@ -54,6 +54,7 @@ void leave()
 }
 
 ## Photo of the subsystem
+![gripper image](https://user-images.githubusercontent.com/47099146/57352152-1431b580-7182-11e9-9adc-e00efc8819d4.jpeg)
 
 ## Testing Phase
 ## Functionality Test Report
