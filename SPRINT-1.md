@@ -99,6 +99,7 @@ void right()
   }
 
 ## Photo of the subsystem
+![base image](https://user-images.githubusercontent.com/47099146/57351935-4f7fb480-7181-11e9-9612-716db6e46d32.jpeg)
 
 ## Testing phase
 ## Functionality Test Report  
