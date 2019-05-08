@@ -14,89 +14,89 @@ The MIT app sends their signals to arduino mega 2560 through bluetooth. By the s
  12 V battery is used to supply power to the DC motors and 5 V battery is used to supply power to arduino. 
 ## Program
 
-int l1=32;
-int l2=33;
-int r1=45;
-int r2=44;
-void setup() 
-{
-  pinMode(l1,OUTPUT);
-  pinMode(l2,OUTPUT);
-  pinMode(r1,OUTPUT);
-  pinMode(r2,OUTPUT);
-}
-
-void loop() {
-  char data=Serial.read();
-    if(data=='s')
-    {
-      Serial.println("Forward");
-      forward();
-      }
-    else if(data=='w')
-    {
-      Serial.println("Reverse");
-      reverse();
-      }
-    else if(data=='a')
-    {
-      Serial.println("LEFT");
-      left();
-      }
-    else if(data=='d')
-    {
-      Serial.println("Right");
-      right();
-      }
-
-void forward()
-    {
-      digitalWrite(l1,HIGH);
-      digitalWrite(l2,LOW);
-      digitalWrite(r1,HIGH);
-      digitalWrite(r2,LOW);
-      delay(100);
-      digitalWrite(l1,HIGH);
-      digitalWrite(l2,HIGH);
-      digitalWrite(r1,HIGH);
-      digitalWrite(r2,HIGH); 
+int l1=32;                                                                                                    
+int l2=33;                                                                                                 
+int r1=45;                                                                                                        
+int r2=44;                                                                                                               
+void setup()                                                                                               
+{                                                                                                                  
+  pinMode(l1,OUTPUT);                                                                                                
+  pinMode(l2,OUTPUT);                                                                                                      
+  pinMode(r1,OUTPUT);                                                                                                 
+  pinMode(r2,OUTPUT);                                                                                                      
+}                                                                                                                 
+                                                                                                                      
+void loop() {                                                                                                          
+  char data=Serial.read();                                                                                            
+    if(data=='s')                                                                                                       
+    {                                                                                                                      
+      Serial.println("Forward");                                                                                         
+      forward();                                                                                                        
+      }                                                                                                                    
+    else if(data=='w')                                                                                                      
+    {                                                                                                                       
+      Serial.println("Reverse");                                                                                     
+      reverse();                                                                                                    
+      }                                                                                                                    
+    else if(data=='a')                                                                                                  
+    {                                                                                                          
+      Serial.println("LEFT");                                                                                             
+      left();                                                                                                               
+      }                                                                                                                 
+    else if(data=='d')                                                                                                          
+    {                                                                                                        
+      Serial.println("Right");                                                                                          
+      right();                                                                                                           
+      }                                                                                                                           
+                                                                                                                             
+void forward()                                                                                                     
+    {                                                                                                                       
+      digitalWrite(l1,HIGH);                                                                                           
+      digitalWrite(l2,LOW);                                                                                               
+      digitalWrite(r1,HIGH);                                                                                                   
+      digitalWrite(r2,LOW);                                                                                                  
+      delay(100);                                                                                                     
+      digitalWrite(l1,HIGH);                                                                                                                                                                                                                                                                        
+      digitalWrite(l2,HIGH);                                                                                                                                                                                                                                     
+      digitalWrite(r1,HIGH);                                                                                           
+      digitalWrite(r2,HIGH);                                                                
     }
 void reverse()
 {
-      digitalWrite(l1,LOW);
-      digitalWrite(l2,HIGH);
-      digitalWrite(r1,LOW);
-      digitalWrite(r2,HIGH);
-      delay(100);
-      digitalWrite(l1,HIGH);
-      digitalWrite(l2,HIGH);
-      digitalWrite(r1,HIGH);
-      digitalWrite(r2,HIGH); 
-  }
-void left()
-{
-      digitalWrite(l2,LOW);
-      digitalWrite(l1,HIGH);
-      digitalWrite(r2,HIGH);
-      digitalWrite(r1,LOW);
-      delay(100);
-      digitalWrite(l1,HIGH);
-      digitalWrite(l2,HIGH);
-      digitalWrite(r1,HIGH);
-      digitalWrite(r2,HIGH); 
-  }
-void right()
-{
-      digitalWrite(l2,HIGH);
-      digitalWrite(l1,LOW);
-      digitalWrite(r2,LOW);
-      digitalWrite(r1,HIGH);
-      delay(100);
-      digitalWrite(l1,HIGH);
-      digitalWrite(l2,HIGH);
-      digitalWrite(r1,HIGH);
-      digitalWrite(r2,HIGH); 
-  }
+      digitalWrite(l1,LOW);                                                                                   
+      digitalWrite(l2,HIGH);                                                                                       
+      digitalWrite(r1,LOW);                                                                                           
+      digitalWrite(r2,HIGH);                                                                                             
+      delay(100);                                                                                                        
+      digitalWrite(l1,HIGH);                                                                                          
+      digitalWrite(l2,HIGH);                                                                                            
+      digitalWrite(r1,HIGH);                                                                                     
+      digitalWrite(r2,HIGH);                                                                                          
+  }                                                                                                                  
+void left()                                                                                                      
+{                                                                                                                      
+      digitalWrite(l2,LOW);                                                                                          
+      digitalWrite(l1,HIGH);                                                                                            
+      digitalWrite(r2,HIGH);                                                                                     
+      digitalWrite(r1,LOW);                                                                                         
+      delay(100);                                                                                                                
+      digitalWrite(l1,HIGH);                                                                                             
+      digitalWrite(l2,HIGH);                                                                                                         
+      digitalWrite(r1,HIGH);                                                                                                  
+      digitalWrite(r2,HIGH);                                                                                                        
+  }                                                                                                                     
+void right()                                                                                                          
+{                                                                                                                                  
+      digitalWrite(l2,HIGH);                                                                                                 
+      digitalWrite(l1,LOW);                                                                                             
+      digitalWrite(r2,LOW);                                                                                                                                                                                                   
+      digitalWrite(r1,HIGH);                                                                                                                                                                                           
+      delay(100);                                                                                                                                                                                                              
+      digitalWrite(l1,HIGH);                                                                                                                                                                                                
+      digitalWrite(l2,HIGH);                                                                                                                                                                                                                                
+      digitalWrite(r1,HIGH);                                                                                     
+      digitalWrite(r2,HIGH);                                                                                       
+  }                                                                                                                     
 
 ## Photo of the subsystem
 ![base image](https://user-images.githubusercontent.com/47099146/57351935-4f7fb480-7181-11e9-9612-716db6e46d32.jpeg)
