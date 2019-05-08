@@ -19,39 +19,39 @@ For arduino mega 2560, a supply of 5 V is provided.
 
 ## Program
 
-Servo s1,s2;
-int pos1=0;
-int pos2=180;
-{s1.attach(51);
-  s2.attach(50);
-  s1.write(pos1);
-  s2.write(pos2);
-}
+Servo s1,s2;                                                                                                     
+int pos1=0;                                                                                                             
+int pos2=180;                                                                                                      
+{s1.attach(51);                                                                                                            
+  s2.attach(50);                                                                                                       
+  s1.write(pos1);                                                                                     
+  s2.write(pos2);                                                                               
+}                                                                                           
 
-else if(data=='p')
-  {Serial.println("PICK");
-    pick();
-    }
-  else if(data=='l')
-  {Serial.println("LEAVE");
-    leave();
-    }
-
-void pick()
-{
-  pos1=pos1+5;
-  pos2=pos2-5;
-  s1.write(pos1);
-  s2.write(pos2);
-}
-
-void leave()
-{
-  pos1=pos1-5;
-  pos2=pos2+5;
-  s1.write(pos1);
-  s2.write(pos2);  
-}
+else if(data=='p')                                                                                               
+  {Serial.println("PICK");                                                                                            
+    pick();                                                                                                        
+    }                                                                                                                   
+  else if(data=='l')                                                                                               
+  {Serial.println("LEAVE");                                                                                              
+    leave();                                                                                                       
+    }                                                                                                                 
+                                                                                                              
+void pick()                                                                                                            
+{                                                                                                              
+  pos1=pos1+5;                                                                                                        
+  pos2=pos2-5;                                                                                                         
+  s1.write(pos1);                                                                                                     
+  s2.write(pos2);                                                                                                     
+}                                                                                                              
+                
+void leave()                                                        
+{                                                                            
+  pos1=pos1-5;                                                                                 
+  pos2=pos2+5;                                                                                             
+  s1.write(pos1);                                                                                               
+  s2.write(pos2);                                                                                                  
+}                                                                                                             
 
 ## Photo of the subsystem
 ![gripper image](https://user-images.githubusercontent.com/47099146/57352152-1431b580-7182-11e9-9adc-e00efc8819d4.jpeg)
